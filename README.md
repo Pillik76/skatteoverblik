@@ -4,6 +4,18 @@ Desktop app til dansk skattepligtig med udlandsophold (§33a og andre lande).
 
 ---
 
+> ### Inden du forventer et resultat — læs dette først
+>
+> Appen kræver **to ting** før skatteberegningen låses op:
+>
+> 1. **Alle 12 måneders lønsedler** skal være indlæst (PDF-filer for hele kalenderåret)
+> 2. **Alle 365 dage i rejsekalenderen** skal være udfyldt med et opholdsland
+>
+> Mangler der én lønseddel eller én enkelt dag i kalenderen, vises der **ingen skatteberegning**.  
+> Det kan godt tage lidt tid at udfylde kalenderen første gang — plan en time til det.
+
+---
+
 ## Download og installation
 
 ### Trin 1 — Download programmet
