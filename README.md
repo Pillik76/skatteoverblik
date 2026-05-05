@@ -27,13 +27,43 @@ Eller download direkte (klik og gem filen):
 
 ---
 
-### Trin 3 — Første gang du åbner appen
+### Trin 3 — Opsætning første gang
 
 1. Klik **Vælg mappe…** og peg på mappen med dine lønsedler (PDF-filer)
-2. Klik **Gem og fortsæt**
-3. Klik **Læs lønsedler** for at indlæse dine lønsedler automatisk
-4. Udfyld rejsekalenderen for det valgte år dag for dag
-5. Skatteberegningen låses op når alle dage er udfyldt
+2. Klik **Gem og fortsæt** — du er nu på dashboardet
+
+---
+
+### Trin 4 — Indlæs dine lønsedler
+
+1. Vælg det år du vil beregne skat for (f.eks. 2025) øverst i appen
+2. Klik **Læs lønsedler** — appen finder og læser automatisk alle PDF-lønsedler i din mappe
+3. Du skal have **alle 12 måneders lønsedler** for at få et komplet resultat  
+   *(mangler der måneder, vises tallene kun for de måneder der er indlæst)*
+
+---
+
+### Trin 5 — Udfyld rejsekalenderen
+
+Dette er det vigtigste trin — **skatteberegningen er låst indtil alle dage er udfyldt**.
+
+1. Klik på fanen **Rejsekalender**
+2. Vælg et sted nederst (f.eks. Danmark, Taiwan) og klik på dagene i kalenderen for at markere hvor du var
+3. Hold **Shift** nede og klik på en anden dag for at udfylde en hel periode på én gang — f.eks. en måned i Taiwan
+4. Alle 365 dage i året skal udfyldes — appen viser løbende hvor mange dage der mangler
+5. Når kalenderen er komplet vises en grøn status øverst
+
+> **Tip:** Brug rejserapporter, boardingkort eller kalender som kilde. Det er vigtigt at dagene er korrekte da §33a-grænsen (maks. 42 dage i Danmark per rullende 6 måneder) beregnes direkte fra disse data.
+
+---
+
+### Trin 6 — Se skatteberegningen
+
+Når lønsedler er indlæst **og** rejsekalenderen er komplet låses skattefanen op automatisk:
+
+- **Skat-fanen** viser dansk og taiwansk skatteberegning, forventet refusion og §33a-status
+- **Eksporter PDF** genererer et revisorvenligt arbejdspapir du kan sende til din revisor
+- **§33a-status** viser grøn (sikker), gul (tæt på grænsen) eller rød (grænsen overskredet)
 
 ---
 
