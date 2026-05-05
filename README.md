@@ -1,6 +1,6 @@
 # Skatteoverblik — Tax Calculator
 
-Desktop app til dansk skattepligtig med udlandsophold (§33a / Taiwan / Frankrig).
+Desktop app til dansk skattepligtig med udlandsophold (§33a og andre lande).
 
 ---
 
@@ -108,6 +108,16 @@ Al data gemmes **kun på din egen maskine** — ingenting sendes til andre:
 ## Versionshistorik
 
 Se [CHANGELOG.md](CHANGELOG.md) for hvad der er nyt i hver version.
+
+---
+
+## Mangler dit land?
+
+Appen understøtter i øjeblikket Danmark og Taiwan. Har du et udlandsophold i et andet land og ønsker støtte for det?
+
+👉 **[Klik her for at anmode om et nyt land](https://github.com/Pillik76/skatteoverblik/issues/new?title=Lande-request:+%5Bskriv+land+her%5D&body=Hvilket+land+mangler+du+support+for%3F%0A%0ALand%3A+%0AÅrstal%3A+%0AEkstra+info+%28valgfrit%29%3A)**
+
+Skriv blot landets navn i formularen — intet GitHub-kendskab kræves.
 
 ---
 
