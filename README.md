@@ -1,4 +1,4 @@
-# Skatteoverblik — Tax Calculator
+# Skatteoverblik SE — Tax Calculator
 
 Desktop app til dansk skattepligtig med udlandsophold (§33a og andre lande).
 
@@ -8,12 +8,12 @@ Desktop app til dansk skattepligtig med udlandsophold (§33a og andre lande).
 
 ### Trin 1 — Download programmet
 
-👉 **[Klik her for at åbne download-siden](https://github.com/Pillik76/skatteoverblik/releases/latest)**
+👉 **[Klik her for at åbne download-siden](https://github.com/Pillik76/skatteoverblik-se/releases/latest)**
 
 På siden der åbner: scroll ned til bunden og klik på **Assets** for at folde listen ud — klik derefter på **TaxCalculator.exe** for at downloade.
 
 Eller download direkte (klik og gem filen):  
-👉 **[TaxCalculator.exe — direkte download](https://github.com/Pillik76/skatteoverblik/releases/download/v2026.2.0/TaxCalculator.exe)**
+👉 **[TaxCalculator.exe — direkte download](https://github.com/Pillik76/skatteoverblik-se/releases/download/v2026.2.0/TaxCalculator.exe)**
 
 ---
 
@@ -115,7 +115,7 @@ Se [CHANGELOG.md](CHANGELOG.md) for hvad der er nyt i hver version.
 
 Appen understøtter i øjeblikket Danmark og Taiwan. Har du et udlandsophold i et andet land og ønsker støtte for det?
 
-👉 **[Klik her for at anmode om et nyt land](https://github.com/Pillik76/skatteoverblik/issues/new?title=Lande-request:+%5Bskriv+land+her%5D&body=Hvilket+land+mangler+du+support+for%3F%0A%0ALand%3A+%0AÅrstal%3A+%0AEkstra+info+%28valgfrit%29%3A)**
+👉 **[Klik her for at anmode om et nyt land](https://github.com/Pillik76/skatteoverblik-se/issues/new?title=Lande-request:+%5Bskriv+land+her%5D&body=Hvilket+land+mangler+du+support+for%3F%0A%0ALand%3A+%0AÅrstal%3A+%0AEkstra+info+%28valgfrit%29%3A)**
 
 Skriv blot landets navn i formularen — intet GitHub-kendskab kræves.
 
